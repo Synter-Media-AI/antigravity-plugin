@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "synter",
+  "displayName": "Synter",
+  "version": "1.0.0",
+  "description": "Review ad performance, audit tracking, and plan campaigns across connected ad accounts through Synter's hosted MCP. Spend changes need your approval.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my connected ad accounts and show the last 7 days of spend by platform",
+    "Audit conversion tracking on my connected accounts and list what is broken",
+    "Draft a paused campaign plan for this landing page and show it to me before anything goes live"
+  ],
+  "author": {
+    "name": "Synter",
+    "email": "joel@synterai.com",
+    "url": "https://synterai.com"
+  },
+  "homepage": "https://synterai.com/integrations/antigravity",
+  "repository": "https://github.com/Synter-Media-AI/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ads",
+    "advertising",
+    "ppc",
+    "google-ads",
+    "meta-ads",
+    "linkedin-ads",
+    "reporting",
+    "attribution",
+    "conversion-tracking",
+    "mcp"
+  ]
+}
