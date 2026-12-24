@@ -11,19 +11,13 @@ Anything that changes an account or spends money waits for your explicit approva
 
 ## Install and sign in
 
-From the Antigravity Marketplace (or once listed):
-
-```bash
-agy plugin install synter@antigravity-plugins-partners
-```
-
-Or install directly from the public GitHub repository:
+Install directly from the public GitHub repository:
 
 ```bash
 agy plugin install https://github.com/Synter-Media-AI/antigravity-plugin
 ```
 
-In the Antigravity App, open **Customizations > Marketplace** and install **Synter**.
+Once the Antigravity Marketplace listing is approved, you will also be able to install it with `agy plugin install synter@antigravity-plugins-partners` or from **Customizations > Marketplace** in the Antigravity App.
 
 The plugin adds one remote MCP server, `synter`, at `https://mcp.synterai.com` (Streamable HTTP). It uses OAuth 2.1 with PKCE and dynamic client registration, so there is no API key to paste. On first use, sign in through your browser: in the Antigravity App, click **Authenticate** next to the Synter server under **Customizations > Installed > MCP Servers**; in the CLI, open `/plugin`, expand **synter** under Installed, and choose **Sign in**. Then run `/quickstart`.
 
