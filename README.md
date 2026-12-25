@@ -25,7 +25,7 @@ The plugin adds one remote MCP server, `synter`, at `https://mcp.synterai.com` (
 
 - **MCP server:** `synter` (remote, OAuth). Tools cover connection status, connected accounts, performance pulls per platform, GA4 reports, attribution, spend reconciliation, pixel health, account audits, forecasts, budget proposals, ad copy, audiences, creative assets, and campaign plans with preflight, approval, and execution.
 - **Rules:** `rules/AGENTS.md` (always on: approval before spend, account confirmation, no invented IDs or numbers) and `rules/brand-and-safety.md` (applied when writing copy or changing campaigns).
-- **Skills** (run as `/<name>`):
+- **Skills** (`skills/`, 170 verified Synter skills, run as `/<name>` — core entry points below):
   - Get started: `quickstart`, `connect`, `help`, `learn`
   - Reporting and measurement: `report`, `executive-reporting`, `attribution`, `roas-calculator`, `platform-benchmarks`, `anomaly-detector`
   - Audits: `conversion-tracking`, `pixel-capi-auditor`, `campaign-structure-auditor`, `geo-integrity-audit`, `ad-policy-compliance`, `creative-fatigue-detector`, `negative-keywords`, `llm-visibility-audit`
@@ -43,4 +43,4 @@ The plugin adds one remote MCP server, `synter`, at `https://mcp.synterai.com` (
 
 The plugin contains no credentials, hooks, or local executables. All tool calls go to Synter's hosted server over HTTPS and act only on accounts you connected and authorized. Writes require your approval; new campaigns are drafted as plans and reviewed with a preflight before execution.
 
-[Source](https://github.com/Synter-Media-AI/antigravity-plugin) · [Privacy](https://synterai.com/privacy) · [Terms](https://synterai.com/terms) · [Docs](https://synterai.com/docs/mcp) · [Support](https://synterai.com/contact)
+[Source](https://github.com/Synter-Media-AI/antigravity-plugin) · [Privacy](https://synterai.com/privacy) · [Terms](https://synterai.com/terms) · [Docs](https://synterai.com/docs/mcp) · [Support](https://synterai.com/contact) · [Security](SECURITY.md)
