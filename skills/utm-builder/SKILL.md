@@ -9,7 +9,7 @@ Generate, append, validate, and audit UTM-tagged URLs and platform URL suffixes 
 
 ## Prerequisites & Inputs
 
-- **Destination URL(s)**: Clean landing page URL(s) on the canonical public domain (e.g., `https://synterai.com/get-started`).
+- **Destination URL(s)**: Clean landing page URL(s) on the canonical public domain (e.g., `https://synterai.com/signup`).
 - **Target Platform(s)**: One or more platforms (`google`, `meta`, `linkedin`, `reddit`, `tiktok`, `x`, `microsoft`, `openai_ads`, `email`, or `organic_<platform>`).
 - **Campaign & Variant Identifiers**: Campaign slug (`{descriptor}_{date_or_quarter}`), optional creative variant (`utm_content`), and optional workspace access when running `update_campaign_utms` or `google_ads_set_url_suffix.py`.
 
@@ -44,8 +44,8 @@ Generate, append, validate, and audit UTM-tagged URLs and platform URL suffixes 
 
 Links navigating between pages on the **same** website (e.g., `synterai.com` or a customer's own domain) must **never** include `utm_*` query parameters. Internal UTMs (`?utm_source=pricing&utm_medium=cta` or `?utm_source=blog`) overwrite the external acquisition cookie stored by middleware/`synter-pixel.js` and destroy true paid attribution in CRM.
 
-- **Wrong**: `<a href="/get-started?utm_source=pricing&utm_medium=cta">Get started</a>`
-- **Right**: `<a href="/get-started">Get started</a>` or `<a href="/subscribe?plan=solo">Subscribe to Solo</a>`
+- **Wrong**: `<a href="/signup?utm_source=pricing&utm_medium=cta">Sign up</a>`
+- **Right**: `<a href="/signup">Sign up</a>` or `<a href="/subscribe?plan=solo">Subscribe to Solo</a>`
 
 ## Execution Workflow
 
